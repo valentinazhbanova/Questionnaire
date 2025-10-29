@@ -1,0 +1,36 @@
+.header, .image-container, .btn {
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    background-color: #fbe0d6;
+}
+
+h1 {
+    font-size: 35px;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+h2 {
+    font-size: 27px;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+#one, #two {
+    font-size: 25px;
+    font-family: 'Source Sans Pro', sans-serif;
+    padding: 20px;
+    background-color: #e1a27b;
+    color: black;
+    border: none;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+@media all and (max-width:500px) {
+    #myImage {
+        width: 300px;
+        height: 200px;
+    }
+}
